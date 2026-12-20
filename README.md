@@ -1,5 +1,4 @@
-Olá. 
-
-Meu nome é Daniel Gondim, sou estudante de Análise de Desenvolvimento de Sistemas na Faculdade Senac Goiás. Estou cursando o terceiro período e meu perfil no Github contém exercícios feitos para a faculdade e para cursos realizados na internet.
-
-Faço estágio no time de Qualidade da ZG Soluções e possuo a certificação CTFL Foundation Level. 
+Analista de QA com mais de 4 anos de experiência em planejamento de testes, automação E2E com Playwright e
+rastreamento de defeitos (Jira) em times Agile/Scrum com deploys diários. Sólido conhecimento das regras de negócio,
+atuando como ponte entre negócio, desenvolvimento, suporte e clientes. Certificado ISTQB CTFL, com formação em
+Análise e Desenvolvimento de Sistemas e carreira anterior em jornalismo.
